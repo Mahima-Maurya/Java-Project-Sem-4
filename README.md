@@ -21,7 +21,7 @@ This project was developed as part of **Semester 4 (BSc IT)** academic curriculu
 - Database Connectivity
 
 ## Requirements to run project
-Java JDK 8
+Java JDK 8 & 
 Wampserver64
 
 ## How to Run the Project
@@ -38,6 +38,7 @@ Wampserver64
 <img width="1903" height="1009" alt="image" src="https://github.com/user-attachments/assets/573ec858-eac8-42a0-a39a-f055a9b5f035" />
 <img width="1370" height="664" alt="image" src="https://github.com/user-attachments/assets/030e5c53-21bd-463b-8d30-67078570316e" />
 <img width="1903" height="1019" alt="image" src="https://github.com/user-attachments/assets/ac6cb3ba-5974-47f9-ad49-3c945b8f1fd5" />
+<img width="1919" height="1020" alt="image" src="https://github.com/user-attachments/assets/f260912d-dde5-4ab9-9b94-7430c84660d7" />
 
 ##  Project Demo Video
 https://drive.google.com/file/d/1qKDNH_CBSasuJXH1UlGsGRs3DvOZeVFm/view?usp=sharing
