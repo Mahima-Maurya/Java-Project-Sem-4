@@ -20,13 +20,17 @@ This project was developed as part of **Semester 4 (BSc IT)** academic curriculu
 - User Login System
 - Database Connectivity
 
-## How to Run the Project
-1. Install Java JDK 8
-2. Open Command Prompt
-3. Go to jar location
-4. Run command : java -jar SCM.jar
+## Requirements to run project
+Java JDK 8
+Wampserver64
 
-   username is admin
+## How to Run the Project
+1. Download the given SCM.jar file
+1. Open Command Prompt
+2. Go to jar location
+3. Run command : java -jar SCM.jar
+
+   username is admin &
    password is admin
    
 ## Screenshots
@@ -36,4 +40,5 @@ This project was developed as part of **Semester 4 (BSc IT)** academic curriculu
 <img width="1903" height="1019" alt="image" src="https://github.com/user-attachments/assets/ac6cb3ba-5974-47f9-ad49-3c945b8f1fd5" />
 
 ##  Project Demo Video
+https://drive.google.com/file/d/1qKDNH_CBSasuJXH1UlGsGRs3DvOZeVFm/view?usp=sharing
 
