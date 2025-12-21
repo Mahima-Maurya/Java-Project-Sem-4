@@ -20,15 +20,12 @@ This project was developed as part of **Semester 4 (BSc IT)** academic curriculu
 - User Login System
 - Database Connectivity
 
-## jar file of project
-
 ## How to Run the Project
-1. Clone the repository
-2. Open project in NetBeans
-3. Import the MySQL database
-4. Attach to Wampserver64
-5. Update DB credentials in code
-6. Run LoginPage.java
+1. Install Java JDK 8
+2. Open Command Prompt
+3. Go to jar location
+4. Run command : java -jar SCM.jar
+
    username is admin
    password is admin
    
